@@ -1,0 +1,25 @@
+{
+  "name": "poolscout-backend-1",
+  "version": "1.0.0",
+  "description": "PoolScout is an app designed to help pool players in local leagues find matches and track their stats.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "build": "npm install && npm install -g nodemon",
+    "install": "npm install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StateNull-Studio/PoolScout-Backend.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/StateNull-Studio/PoolScout-Backend/issues"
+  },
+  "homepage": "https://github.com/StateNull-Studio/PoolScout-Backend#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
